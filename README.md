@@ -19,11 +19,6 @@
      MILLY.md, POLICY.md, AGENTS.md, CLAUDE.md, .claude/commands/milly.md,
      .github/agents/milly.md. (CLAUDE.md only imports AGENTS.md, so edit
      agent instructions in AGENTS.md.)
-  7. LiMMy (early version) is a second, independent tutor that helps students
-     understand the task and get unstuck while they work. Its files are
-     LIMMY.md, .claude/commands/limmy.md and .github/agents/limmy.md, plus
-     its sections in AGENTS.md and below. Keep it, or remove those to ship
-     without it; neither tutor depends on the other.
 
   Delete this comment block when the task is ready.
 -->
@@ -65,15 +60,3 @@ MiLLy works with whatever AI assistant you already use:
 - **Web chat (ChatGPT, Claude, …):** paste the contents of [`MILLY.md`](MILLY.md) and [`POLICY.md`](POLICY.md) into the chat along with the task description and your work, then say *"Run MiLLy"*.
 
 You can scope the quiz (*"Run MiLLy on exercise 2"*) or run it again for more practice (*"quiz me again"*) — the questions will vary each time. MiLLy is there to test your understanding, not to do the work for you. What help AI assistants may give with the task itself is set out in [`POLICY.md`](POLICY.md) — and whatever it allows, remember that you must be able to explain the work you submit.
-
-### 🧭 Get help with LiMMy (early version)
-
-While you work on the task, **LiMMy** can help you understand it and get unstuck. Ask it to rephrase a prompt you find hard to read, explain a concept the task relies on, look at an error with you, or think a problem through. It explains ideas as directly as you like, and when you are stuck it starts with a small hint and gives more only if you need it. It will not write your submission: what help AI assistants may give with the task itself is set out in [`POLICY.md`](POLICY.md).
-
-LiMMy works with whatever AI assistant you already use:
-
-- **VS Code / Codespaces with Copilot:** select the **LiMMy** agent in the Copilot Chat agent picker, or just ask: *"Run LiMMy"*.
-- **CLI agents (Claude Code, Codex, Gemini CLI, …):** open the agent in this repository and say *"Run LiMMy"* (in Claude Code you can also type `/limmy`).
-- **Web chat (ChatGPT, Claude, …):** paste the contents of [`LIMMY.md`](LIMMY.md) and [`POLICY.md`](POLICY.md) into the chat along with the task description and your work, then ask your question.
-
-You can ask in any language. LiMMy is an early version; tell your teacher what works and what does not.
