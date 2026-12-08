@@ -10,3 +10,10 @@ If the user asks to "run MiLLy", "start the mastery learning loop", "quiz me", o
 
 1. Read [`MILLY.md`](MILLY.md) in the repository root.
 2. Follow it exactly — it defines a structured, one-question-at-a-time tutoring loop.
+
+## LiMMy — Learning in the Moment
+
+If the user asks to "run LiMMy", "start LiMMy", or asks LiMMy for help:
+
+1. Read [`LIMMY.md`](LIMMY.md) in the repository root.
+2. Follow it — it defines how to help a learner understand the task and get unstuck without doing the work for them.
