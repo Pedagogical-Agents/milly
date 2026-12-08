@@ -10,7 +10,7 @@
     hints and explanations only.
   - This file governs help with the *submission*. It does not change how the
     MiLLy quiz runs: MiLLy always asks questions and assesses answers, and
-    never answers its own questions for the student (see MILLY.md).
+    never answers its own questions for the student (see .agents/MILLY.md).
 
   The policy shipped here is the strict default. Delete this comment block
   when the policy is ready.

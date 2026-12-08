@@ -8,5 +8,5 @@ If `POLICY.md` is missing, or silent or unclear on the kind of help requested, t
 
 If the user asks to "run MiLLy", "start the mastery learning loop", "quiz me", or similar:
 
-1. Read [`MILLY.md`](MILLY.md) in the repository root.
+1. Read [`.agents/MILLY.md`](.agents/MILLY.md).
 2. Follow it exactly — it defines a structured, one-question-at-a-time tutoring loop.
